@@ -2,7 +2,7 @@ Welcome to the software-engineering wiki!
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h3><strong>Sprint 1 Meeting Minutes</strong></h3>
-<p>📅 <strong>Date</strong>: March 12, 2025<br>
+<p>📅 <strong>Date</strong>: 2.14, 2025<br>
 📍 <strong>Location</strong>: Online Meeting (Zoom / Teams)<br>
 👥 <strong>Attendees</strong>:</p>
 <ul>
@@ -40,10 +40,10 @@ Xiong Ruixuan | Test Engineer | Develop test cases, ensure system functionality 
 <p>🔹 <strong>Sprint 1 focuses on defining requirements, setting up the development environment, and initial design work.</strong><br>
 🔹 <strong>Each team member has clearly assigned tasks and deadlines.</strong><br>
 🔹 <strong>Next meeting will review progress and start Sprint 2 planning.</strong></p>
-<p>📌 <strong>Next Meeting Scheduled:</strong> March 22, 2025<br>
-🚀 <strong>Sprint 1 Completion Target:</strong> March 25, 2025</p>
+<p>📌 <strong>Next Meeting Scheduled:</strong> February 22, 2025<br>
+🚀 <strong>Sprint 1 Completion Target:</strong> February 25, 2025</p>
 <hr>
 <p>📄 <strong>Prepared by:</strong> Yang Mingqi (Documentation Specialist)<br>
-🔄 <strong>Last Updated:</strong> March 12, 2025</p></body></html><!--EndFragment-->
+🔄 <strong>Last Updated:</strong>February 12, 2025</p></body></html><!--EndFragment-->
 </body>
 </html>
