@@ -1,6 +1,4 @@
-在 **Wiki** 中记录 **Sprint 1** 的结果，通常需要清晰的结构，确保所有团队成员都能理解和参考。以下是建议的格式和内容：  
 
----
 
 ### **Sprint 1 Summary - Skateboard Rental App**  
 
