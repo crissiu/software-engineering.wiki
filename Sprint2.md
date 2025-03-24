@@ -3,7 +3,7 @@
 
 <hr>
 <h2>📝 <strong>Sprint 2 Meeting Minutes – Skateboard Rental App</strong></h2>
-<p><strong>📅 Date:</strong> [Insert Date]<br>
+<p><strong>📅 Date:</strong> [March 18th 18:00pm]<br>
 <strong>🧑‍🤝‍🧑 Attendees:</strong></p>
 <ul>
 <li>Song Yucheng (Project Manager)</li>
