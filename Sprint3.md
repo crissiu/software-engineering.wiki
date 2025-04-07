@@ -3,7 +3,7 @@
 ---
 
 ## 📝 **Sprint 3 Meeting Notes – Skateboard Rental App**  
-**📅 Date:** [Insert Date]  
+**📅 Date:** [4.1]  
 **🧑‍🤝‍🧑 Attendees:**  
 - Song Yucheng (Scrum Master)  
 - Huang Siyuan (Backend Engineer)  
