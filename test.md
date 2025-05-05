@@ -1,8 +1,9 @@
-<html>
+<<html>
 <body>
-<!--StartFragment--><h2 data-start="79" data-end="106" class="">✅ Sprint 3 - Test Report</h2>
-<h3 data-start="108" data-end="134" class="">🧪 1. Function Testing</h3>
-<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
+<hr>
+<h2>✅ Sprint 3 - Test Report</h2>
+<h3>🧪 1. Function Testing</h3>
+
 Feature | Status | Notes
 -- | -- | --
 User Login | ✅ Passed | Login validation and session creation tested
@@ -11,6 +12,24 @@ Scooter Unlock | ✅ Passed | Unlock button transitions to scan flow
 Notification Display | ✅ Passed | New messages show with badge update
 Credit System Display | ✅ Passed | User credit score displayed on profile page
 
-</div></div><!--EndFragment-->
+
+<hr>
+<h3>✅ Summary</h3>
+<ul>
+<li>
+<p>All key features and APIs tested successfully.</p>
+</li>
+<li>
+<p>Front-end layout and navigation behave correctly on multiple screen sizes.</p>
+</li>
+<li>
+<p>No major bugs were discovered during this round.</p>
+</li>
+<li>
+<p>Ready to proceed with Sprint 4 development based on a stable base.</p>
+</li>
+</ul>
+<hr>
+
 </body>
 </html>
