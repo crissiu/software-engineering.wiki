@@ -111,7 +111,7 @@ Documentation | Finalized and submitted both the Design Report and Test Report
 </li>
 </ul>
 <hr>
-<p>如需中文版、PPT演讲稿内容或展示用说明文档，我也可以继续为你生成！✅</p></body></html><!--EndFragment-->
+<p>✅</p></body></html><!--EndFragment-->
 </body>
 </html>当然可以！以下是为你撰写的 **Sprint 4 Wiki 会议记录（英文版）**，结构清晰、内容完整，适用于 GitHub Wiki、Notion 或项目总结材料：
 
